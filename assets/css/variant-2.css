@@ -1143,7 +1143,7 @@ svg {
 /* Showroom -------------------------------------------------------------- */
 .v2-showroom {
   position: relative;
-  padding: clamp(84px, 9vw, 132px) 0 0;
+  padding: clamp(84px, 9vw, 132px) 0 clamp(56px, 5vw, 84px);
   overflow: clip;
   background: var(--bg);
 }
