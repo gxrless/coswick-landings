@@ -874,7 +874,8 @@ svg {
 
 .v2-format__title {
   margin-top: 22px;
-  font-size: clamp(3rem, 6.2vw, 5.65rem);
+  /* fits the text column even with wide fallback fonts */
+  font-size: clamp(3rem, 4.6vw, 4.3rem);
   line-height: 0.88;
 }
 
@@ -1243,16 +1244,10 @@ svg {
   margin-top: 28px;
 }
 
-.v2-showroom__note {
-  max-width: 30ch;
-  color: var(--muted);
-  font-size: 12.5px;
-  line-height: 1.55;
-}
-
 .v2-showroom__media {
   position: relative;
   width: 100%;
+  margin-top: -48px;
   padding: 0 0 42px 64px;
 }
 
@@ -1367,10 +1362,9 @@ svg {
 
 .v2-footer__phone {
   color: var(--text);
-  font-size: clamp(1.8rem, 2.6vw, 2.4rem);
-  font-weight: 600;
-  letter-spacing: -0.025em;
-  line-height: 1.05;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.55;
   transition: color 0.2s ease;
 }
 
@@ -1570,7 +1564,7 @@ svg {
 
   .v2-showroom__media {
     max-width: 620px;
-    margin-inline: auto;
+    margin: 0 auto;
   }
 
   .v2-footer__top {
@@ -1772,7 +1766,7 @@ svg {
   }
 
   .v2-format__title {
-    font-size: clamp(2.25rem, 11.2vw, 4.2rem);
+    font-size: clamp(1.75rem, 8.9vw, 4rem);
   }
 
   .v2-format__frame::before {
