@@ -1162,10 +1162,6 @@ svg {
   line-height: 0.88;
 }
 
-.v2-showroom__head .v2-lead {
-  padding-bottom: 6px;
-}
-
 .v2-showroom__grid {
   display: grid;
   grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
@@ -1247,7 +1243,7 @@ svg {
 .v2-showroom__media {
   position: relative;
   width: 100%;
-  margin-top: -48px;
+  margin-top: -96px;
   padding: 0 0 42px 64px;
 }
 
@@ -1546,8 +1542,7 @@ svg {
     align-items: start;
   }
 
-  .v2-section-head .v2-lead,
-  .v2-showroom__head .v2-lead {
+  .v2-section-head .v2-lead {
     padding-bottom: 0;
   }
 
