@@ -960,10 +960,6 @@ svg {
   white-space: nowrap;
 }
 
-.v2-format__cta {
-  margin-top: 32px;
-}
-
 .v2-format__media {
   width: 100%;
   max-width: 520px;
@@ -1789,10 +1785,7 @@ svg {
     border-width: 6px;
   }
 
-  .v2-selection__cta .v2-btn,
-  .v2-showroom__cta .v2-btn,
-  .v2-coatings__foot .v2-btn,
-  .v2-format__cta .v2-btn {
+  .v2-showroom__cta .v2-btn {
     width: 100%;
   }
 
